@@ -22,8 +22,8 @@ jobs:
     uses: arcade-red-team/.github/.github/workflows/atlas-observatory-reusable.yml@main
     with:
       upstream-repo: "OpenHands/OpenHands"
-      source-path: "frontend/src"
+      source-path: "src"
       language: "typescript"
       rulite-lang: "ts"
       language-label: "TypeScript"
-      exclude-dirs: "__tests__,__mocks__,tests"
+      exclude-dirs: "__tests__,__mocks__,tests,mocks,fixtures,dev"
