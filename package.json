@@ -22,7 +22,7 @@
   "dependencies": {
     "@heroui/react": "3.2.8",
     "@heroui/styles": "3.2.9",
-    "@microlink/react-json-view": "1.31.58",
+    "@microlink/react-json-view": "1.31.59",
     "@monaco-editor/react": "4.7.0",
     "@openhands/extensions": "0.46.0",
     "@openhands/typescript-client": "1.73.1",
@@ -166,7 +166,7 @@
     "eslint-parser-oxc": "0.1.1",
     "eslint-import-resolver-typescript": "4.4.6",
     "eslint-plugin-i18next": "6.1.5",
-    "eslint-plugin-import-x": "4.20.2",
+    "eslint-plugin-import-x": "4.20.3",
     "eslint-plugin-jsx-a11y": "6.10.2",
     "eslint-plugin-prettier": "5.5.7",
     "eslint-plugin-react": "7.37.5",
